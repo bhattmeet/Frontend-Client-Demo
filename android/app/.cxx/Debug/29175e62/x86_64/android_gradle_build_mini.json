@@ -1,0 +1,20 @@
+{
+  "buildFiles": [
+    "/Users/meetbhatt/Documents/development/flutter/packages/flutter_tools/gradle/src/main/groovy/CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "/Users/meetbhatt/Library/Android/sdk/cmake/3.22.1/bin/ninja",
+      "-C",
+      "/Users/meetbhatt/Documents/GitHub/My Projects/dishdiscover/android/app/.cxx/Debug/29175e62/x86_64",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "/Users/meetbhatt/Library/Android/sdk/cmake/3.22.1/bin/ninja",
+    "-C",
+    "/Users/meetbhatt/Documents/GitHub/My Projects/dishdiscover/android/app/.cxx/Debug/29175e62/x86_64",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {}
+}

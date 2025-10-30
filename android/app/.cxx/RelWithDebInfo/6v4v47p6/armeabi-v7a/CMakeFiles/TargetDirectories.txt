@@ -1,0 +1,2 @@
+/Users/meetbhatt/Documents/GitHub/My Projects/dishdiscover/android/app/.cxx/RelWithDebInfo/6v4v47p6/armeabi-v7a/CMakeFiles/edit_cache.dir
+/Users/meetbhatt/Documents/GitHub/My Projects/dishdiscover/android/app/.cxx/RelWithDebInfo/6v4v47p6/armeabi-v7a/CMakeFiles/rebuild_cache.dir

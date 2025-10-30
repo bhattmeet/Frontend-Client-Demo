@@ -1,0 +1,2 @@
+/Users/meetbhatt/Documents/GitHub/My Projects/dishdiscover/android/app/.cxx/Debug/23186m70/x86_64/CMakeFiles/edit_cache.dir
+/Users/meetbhatt/Documents/GitHub/My Projects/dishdiscover/android/app/.cxx/Debug/23186m70/x86_64/CMakeFiles/rebuild_cache.dir
